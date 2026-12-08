@@ -82,8 +82,8 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-swipe-back": "0.1.1",
-    "@miorin/dsh-ios-top-clearance": "0.1.1"
+    "@miorin/dsh-swipe-back": "0.1.2",
+    "@miorin/dsh-ios-top-clearance": "0.1.2"
   },
   "publishConfig": {
     "access": "public"

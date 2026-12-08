@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-ios-top-clearance':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-swipe-back':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.1.0
@@ -217,12 +217,12 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-ios-top-clearance@0.1.1':
-    resolution: {integrity: sha512-U1g1NdTi1McqTqb/OpVNfgxrLJlXfOrT3ipiELHHI2Vl+nnxKmgsa7FjMKjac0vgiA7//NbSLGpnmWNi+NwZBQ==}
+  '@miorin/dsh-ios-top-clearance@0.1.2':
+    resolution: {integrity: sha512-CewAI6p8DAmCH8AWvBDFi7Ll9V1lvokqHdt3zepGRtH5ZfGVSRHa6bSLox5o6Pc+pfpe6emeFJpqcKWWUpny/g==}
     engines: {dsh: '>=0.2.2-rc.3'}
 
-  '@miorin/dsh-swipe-back@0.1.1':
-    resolution: {integrity: sha512-m2s3fGtRmowHOSXbucUu0uawLucxhmi0A1g1njJ4DUudOFXEs6Mqsk81oEqfqn21k8uQLq18Mw9AFq0SoEpyZA==}
+  '@miorin/dsh-swipe-back@0.1.2':
+    resolution: {integrity: sha512-Q+wg/5mHJfIB+HEO9pIVN0j3NBYD2aTKkFY6zr3xaiemQJqIQ5NNua83p40KCGYfrkxlak6wT/rWkGiTzqympA==}
     engines: {dsh: '>=0.2.2-rc.3'}
 
   '@standard-schema/spec@1.1.0':
@@ -337,9 +337,9 @@ snapshots:
 
   '@miorin/dsh-aggregate@0.1.0': {}
 
-  '@miorin/dsh-ios-top-clearance@0.1.1': {}
+  '@miorin/dsh-ios-top-clearance@0.1.2': {}
 
-  '@miorin/dsh-swipe-back@0.1.1': {}
+  '@miorin/dsh-swipe-back@0.1.2': {}
 
   '@standard-schema/spec@1.1.0': {}
 

@@ -2,6 +2,6 @@
 allowBuilds:
   "esbuild@0.28.2": false
 minimumReleaseAgeExclude:
-  - '@miorin/dsh-ios-top-clearance@0.1.1'
-  - '@miorin/dsh-swipe-back@0.1.1'
+  - '@miorin/dsh-ios-top-clearance@0.1.1 || 0.1.2'
+  - '@miorin/dsh-swipe-back@0.1.1 || 0.1.2'
   - '@miorin/dsh-aggregate@0.1.0'
