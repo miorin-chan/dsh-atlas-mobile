@@ -1,10 +1,10 @@
 name: '@miorin/dsh-atlas-mobile'
-version: 0.2.0
+version: 0.2.1
 private: false
 description: 'Left-edge swipe navigation and iOS Home Screen top clearance.'
 license: MIT
 engines:
-  dsh: '>=0.2.2-rc.5'
+  dsh: '>=0.2.2-rc.5 <0.2.3-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-swipe-back'
