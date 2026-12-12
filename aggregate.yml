@@ -4,12 +4,12 @@ private: false
 description: 'Left-edge swipe navigation and iOS Home Screen top clearance.'
 license: MIT
 engines:
-  dsh: '>=0.2.3-alpha.4 <0.2.4-0'
+  dsh: '>=0.3.0-alpha.1 <0.3.1-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-swipe-back'
-    spec: 0.1.3
+    spec: link:../dsh-swipe-back
     enabled: true
   - name: '@miorin/dsh-ios-top-clearance'
-    spec: 0.1.3
+    spec: link:../dsh-ios-top-clearance
     enabled: true
