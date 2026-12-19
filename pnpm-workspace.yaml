@@ -5,3 +5,4 @@ minimumReleaseAgeExclude:
   - '@miorin/dsh-ios-top-clearance@0.1.1 || 0.1.3 || 0.1.4'
   - '@miorin/dsh-swipe-back@0.1.1 || 0.1.3 || 0.1.4'
   - '@miorin/dsh-aggregate@0.1.0 || 0.1.1'
+  - '@miorin/dsh-mobile-composer-focus@0.1.0'

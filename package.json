@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-mobile",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "MIT",
   "type": "module",
   "description": "Left-edge swipe navigation, iOS Home Screen top clearance, and tap to focus in sessions.",
@@ -86,7 +86,7 @@
   "dependencies": {
     "@miorin/dsh-ios-top-clearance": "0.1.4",
     "@miorin/dsh-swipe-back": "0.1.4",
-    "@miorin/dsh-mobile-composer-focus": "link:../dsh-mobile-composer-focus"
+    "@miorin/dsh-mobile-composer-focus": "0.1.0"
   },
   "publishConfig": {
     "access": "public"

@@ -12,8 +12,8 @@ importers:
         specifier: 0.1.4
         version: 0.1.4
       '@miorin/dsh-mobile-composer-focus':
-        specifier: link:../dsh-mobile-composer-focus
-        version: link:../dsh-mobile-composer-focus
+        specifier: 0.1.0
+        version: 0.1.0
       '@miorin/dsh-swipe-back':
         specifier: 0.1.4
         version: 0.1.4
@@ -224,6 +224,10 @@ packages:
     resolution: {integrity: sha512-CzlriKd9Hm+Iu2HXQoUu+iTJk6Qtb16fZHH3Ijc/LRgf/ErtbHD9uhkJB1dZhxaOcmz7M5ALZT5u7oi9r6IEsw==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
+  '@miorin/dsh-mobile-composer-focus@0.1.0':
+    resolution: {integrity: sha512-4/+2ATsbgdlY53+q7e4EEarclehkGqerWZWjeGBeM+y+mC5e8TC5HSlExuOd1ebhobLK31mMrSINGlr2OPOA/w==}
+    engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
+
   '@miorin/dsh-swipe-back@0.1.4':
     resolution: {integrity: sha512-ozRm3Y+CQMw4eubxdWouqCx41YJgQjACYrAWjWMnmxaLP+CsxAS7shhsXk6DeBYgPihDRHWFBRZoYsB0X7iqOA==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
@@ -341,6 +345,8 @@ snapshots:
   '@miorin/dsh-aggregate@0.1.1': {}
 
   '@miorin/dsh-ios-top-clearance@0.1.4': {}
+
+  '@miorin/dsh-mobile-composer-focus@0.1.0': {}
 
   '@miorin/dsh-swipe-back@0.1.4': {}
 
