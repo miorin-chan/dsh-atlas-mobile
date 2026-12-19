@@ -3,7 +3,7 @@
   "version": "0.2.3",
   "license": "MIT",
   "type": "module",
-  "description": "Left-edge swipe navigation and iOS Home Screen top clearance.",
+  "description": "Left-edge swipe navigation, iOS Home Screen top clearance, and tap to focus in sessions.",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -33,7 +33,7 @@
     "docs/DETAIL.*.md"
   ],
   "engines": {
-    "dsh": ">=0.3.0-alpha.1 <0.3.1-0",
+    "dsh": ">=0.3.0-rc.4 <0.3.1-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -63,11 +63,13 @@
       "runtimeRowId": "dsh-atlas-mobile",
       "plugins": [
         "@miorin/dsh-swipe-back",
-        "@miorin/dsh-ios-top-clearance"
+        "@miorin/dsh-ios-top-clearance",
+        "@miorin/dsh-mobile-composer-focus"
       ],
       "defaults": {
         "@miorin/dsh-swipe-back": true,
-        "@miorin/dsh-ios-top-clearance": true
+        "@miorin/dsh-ios-top-clearance": true,
+        "@miorin/dsh-mobile-composer-focus": true
       }
     },
     "client": {
@@ -83,7 +85,8 @@
   },
   "dependencies": {
     "@miorin/dsh-ios-top-clearance": "0.1.4",
-    "@miorin/dsh-swipe-back": "0.1.4"
+    "@miorin/dsh-swipe-back": "0.1.4",
+    "@miorin/dsh-mobile-composer-focus": "link:../dsh-mobile-composer-focus"
   },
   "publishConfig": {
     "access": "public"

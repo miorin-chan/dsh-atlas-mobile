@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Mobilgeräte",
-    "description": "Wischgeste vom linken Rand und oberer Abstand in der iOS-Home-Bildschirm-App.",
+    "description": "Vom linken Rand zurückwischen, in der iOS-Home-Bildschirm-App oben Platz lassen und zum Schreiben tippen oder klicken.",
     "detail": "docs/DETAIL.de.md"
   }
 }

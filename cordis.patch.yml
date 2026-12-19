@@ -8,6 +8,9 @@
     # @miorin/dsh-ios-top-clearance
     - id: dsh-ios-top-clearance
       name: '@miorin/dsh-ios-top-clearance'
+    # @miorin/dsh-mobile-composer-focus
+    - id: dsh-mobile-composer-focus
+      name: '@miorin/dsh-mobile-composer-focus'
     # @miorin/dsh-atlas-mobile (aggregate runtime)
     - id: dsh-atlas-mobile
       name: "@miorin/dsh-atlas-mobile"

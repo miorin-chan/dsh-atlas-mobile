@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plano de melhoria modular para dispositivos móveis",
-    "description": "Navegação pela borda esquerda e margem superior no app da Tela de Início do iOS.",
+    "description": "Deslize da borda esquerda para voltar, adicione espaço no topo do app da Tela de Início do iOS e toque ou clique para digitar.",
     "detail": "docs/DETAIL.pt.md"
   }
 }

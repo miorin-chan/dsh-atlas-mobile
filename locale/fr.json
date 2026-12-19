@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan d’amélioration modulaire pour mobile",
-    "description": "Geste depuis le bord gauche et marge haute dans l’application d’écran d’accueil iOS.",
+    "description": "Retour depuis le bord gauche, marge en haut de l’app de l’écran d’accueil iOS et saisie au toucher ou au clic.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

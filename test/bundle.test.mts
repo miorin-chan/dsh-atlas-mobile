@@ -44,6 +44,8 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   const memberNames = rows.slice(0, -1).map(row => row.name.split('/').slice(0, 2).join('/'))
   const deduped = memberNames.filter((name, index) => index === 0 || memberNames[index - 1] !== name)
   assert.deepEqual(deduped, manifest.dsh.aggregate.plugins)
+  assert.deepEqual(rows.at(-2), { id: 'dsh-mobile-composer-focus', name: '@miorin/dsh-mobile-composer-focus' })
+  assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-mobile-composer-focus'], true)
 })
 
 test('loads built index.js and client.js via ModuleLoader envelope', async () => {

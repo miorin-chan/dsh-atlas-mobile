@@ -11,6 +11,9 @@ importers:
       '@miorin/dsh-ios-top-clearance':
         specifier: 0.1.4
         version: 0.1.4
+      '@miorin/dsh-mobile-composer-focus':
+        specifier: link:../dsh-mobile-composer-focus
+        version: link:../dsh-mobile-composer-focus
       '@miorin/dsh-swipe-back':
         specifier: 0.1.4
         version: 0.1.4

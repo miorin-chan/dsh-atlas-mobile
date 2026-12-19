@@ -1,10 +1,10 @@
 name: '@miorin/dsh-atlas-mobile'
 version: 0.2.3
 private: false
-description: 'Left-edge swipe navigation and iOS Home Screen top clearance.'
+description: 'Left-edge swipe navigation, iOS Home Screen top clearance, and tap to focus in sessions.'
 license: MIT
 engines:
-  dsh: '>=0.3.0-alpha.1 <0.3.1-0'
+  dsh: '>=0.3.0-rc.4 <0.3.1-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-swipe-back'
@@ -12,4 +12,7 @@ plugins:
     enabled: true
   - name: '@miorin/dsh-ios-top-clearance'
     spec: 0.1.4
+    enabled: true
+  - name: '@miorin/dsh-mobile-composer-focus'
+    spec: link:../dsh-mobile-composer-focus
     enabled: true

@@ -6,10 +6,12 @@ const runtime = createAggregateClient({
   members: [
     "@miorin/dsh-swipe-back",
     "@miorin/dsh-ios-top-clearance",
+    "@miorin/dsh-mobile-composer-focus",
   ],
   defaults: {
     "@miorin/dsh-swipe-back": true,
     "@miorin/dsh-ios-top-clearance": true,
+    "@miorin/dsh-mobile-composer-focus": true,
   },
 })
 
